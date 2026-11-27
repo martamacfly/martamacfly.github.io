@@ -377,6 +377,16 @@ body {
   margin: 0;
 }
 
+.studio-card__body p.studio-card__desc {
+  margin: 0;
+}
+
+.studio-card__list {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--muted);
+}
+
 /* Piconera Tech: un bloque, la web tiene el detalle */
 .studio-card {
   display: block;
