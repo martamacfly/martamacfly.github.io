@@ -355,34 +355,26 @@ body {
   line-height: 1.45;
 }
 
-.studio-card + .project-grid {
+.studio-card + .studio-card {
   margin-top: 1rem;
 }
 
-.project-card__head {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  margin-bottom: 0.6rem;
+.studio-card--static:hover {
+  border-color: var(--border);
 }
 
-.project-card__head .project-card__badge {
-  margin-bottom: 0.3rem;
+.studio-card__banner.studio-card__banner--full {
+  padding: 0;
+  background: #2a2733;
 }
 
-.project-card__head .project-card__title {
+.studio-card__body .project-card__badge {
+  align-self: flex-start;
   margin: 0;
 }
 
-.project-card > .project-card__desc:last-child {
-  margin-bottom: 0;
-}
-
-.project-card__logo {
-  flex: none;
-  width: 3rem;
-  height: 3rem;
-  border-radius: 12px;
+.studio-card__body .project-card__title {
+  margin: 0;
 }
 
 /* Piconera Tech: un bloque, la web tiene el detalle */
