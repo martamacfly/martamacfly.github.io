@@ -359,9 +359,6 @@ body {
   margin-top: 1rem;
 }
 
-.studio-card--static:hover {
-  border-color: var(--border);
-}
 
 .studio-card__banner.studio-card__banner--full {
   padding: 0;
