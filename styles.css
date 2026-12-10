@@ -1,18 +1,20 @@
 /* CV Marta Mañani — estático, accesible, legible */
 :root {
-  --bg: #f1f5ef;
-  --bg-deep: #e2eadc;
-  --ink: #1a1f1c;
-  --muted: #536157;
-  --accent: #2d6b4a;
-  --accent-hover: #24583c;
-  --accent-soft: rgba(45, 107, 74, 0.12);
-  --card: #fafcf8;
-  --border: rgba(26, 31, 28, 0.08);
-  --shadow: 0 18px 50px -24px rgba(26, 31, 28, 0.35);
+  color-scheme: dark;
+  --bg: #2a2733;
+  --bg-deep: #221f2a;
+  --ink: #ece9f2;
+  --muted: #bcb7c9;
+  --accent: #8fcfc2;
+  --accent-hover: #aadcd2;
+  --accent-soft: rgba(116, 179, 168, 0.16);
+  --on-accent: #1f1d26;
+  --card: #332f3e;
+  --border: rgba(255, 255, 255, 0.09);
+  --shadow: 0 18px 50px -24px rgba(0, 0, 0, 0.6);
   --radius: 16px;
-  --font-sans: "Outfit", system-ui, sans-serif;
-  --font-serif: "DM Serif Display", Georgia, serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-serif: "IBM Plex Serif", Georgia, serif;
   --max: 40rem;
 }
 
@@ -36,7 +38,7 @@ body {
   background: var(--bg);
   background-image: radial-gradient(
     ellipse 120% 80% at 100% 0%,
-    rgba(45, 107, 74, 0.1),
+    rgba(116, 179, 168, 0.12),
     transparent 50%
   );
 }
@@ -88,7 +90,7 @@ body {
 .hero__name {
   font-family: var(--font-serif);
   font-size: clamp(2.25rem, 6vw, 2.75rem);
-  font-weight: 400;
+  font-weight: 700;
   line-height: 1.1;
   margin: 0 0 0.35rem;
   color: var(--ink);
@@ -111,7 +113,7 @@ body {
   max-width: 32rem;
   margin: 0 auto 1.75rem;
   color: var(--muted);
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .hero__intro strong {
@@ -146,8 +148,8 @@ body {
 
 .btn--primary {
   background: var(--accent);
-  color: #fff;
-  box-shadow: 0 4px 20px -6px rgba(45, 107, 74, 0.55);
+  color: var(--on-accent);
+  box-shadow: 0 4px 20px -6px rgba(0, 0, 0, 0.55);
 }
 
 .btn--primary:hover {
@@ -197,7 +199,7 @@ body {
 .section__title {
   font-family: var(--font-serif);
   font-size: 1.5rem;
-  font-weight: 400;
+  font-weight: 700;
   margin: 0 0 1.25rem;
   color: var(--ink);
 }
@@ -797,8 +799,8 @@ body {
   height: 2.85rem;
   border-radius: 999px;
   background: var(--accent);
-  color: #fff;
-  box-shadow: 0 8px 24px -10px rgba(45, 107, 74, 0.7);
+  color: var(--on-accent);
+  box-shadow: 0 8px 24px -10px rgba(0, 0, 0, 0.7);
   text-decoration: none;
   opacity: 0;
   visibility: hidden;
@@ -857,4 +859,13 @@ body {
   .to-top {
     display: none;
   }
+}
+
+/* Iconos en blanco: cabecera, contacto y los oscuros sobre fondo oscuro */
+.btn__mark,
+.link-card__mark,
+img[src$="github.svg"],
+img[src$="notion.svg"],
+img[src$="email.svg"] {
+  filter: brightness(0) invert(0.92);
 }
